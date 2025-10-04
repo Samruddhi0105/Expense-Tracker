@@ -1,0 +1,145 @@
+:root {
+  --bg: #0f1724;
+  --card: #1e293b;
+  --accent: #0ea5e9;
+  --text: #e2e8f0;
+  --success: #16a34a;
+  --danger: #ef4444;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f1724, #1e293b);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 800px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: var(--accent);
+}
+
+.transaction-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+.transaction-form input,
+.transaction-form select,
+.transaction-form button {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  font-size: 14px;
+}
+
+#addBtn {
+  background-color: var(--accent);
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#addBtn:hover {
+  background-color: var(--text);
+}
+
+.summary {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.filter {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+#transactionsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.transaction-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--card);
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+}
+
+.transaction-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.transaction-info span {
+  margin-bottom: 3px;
+}
+
+.income {
+  color: var(--success);
+  font-weight: bold;
+}
+
+.expense {
+  color: var(--danger);
+  font-weight: bold;
+}
+
+.delete-btn {
+  background: var(--danger);
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.delete-btn:hover {
+  background: var(--accent);
+}
+
+canvas {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 15px;
+  max-height: 400px;
+  width: 100% !important;
+}
+
+@media(max-width: 600px){
+  .transaction-form {
+    flex-direction: column;
+  }
+  .summary {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
